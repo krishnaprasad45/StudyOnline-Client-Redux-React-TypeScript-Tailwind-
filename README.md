@@ -1,6 +1,7 @@
 <div style="background-color:#f8f9fa; padding: 20px; border-radius: 10px; text-align: left;">
 
-<h1 align="left">Study Online - E-Learning Website</h1>
+<h1 align="left">Frontend - React + TypeScript + Vite 🌟</h1>
+<h2 align="left">Study Online - E-Learning Website</h1>
 
 <p align="left">
   <img src="https://img.shields.io/badge/MERN-Stack-blueviolet"  alt="MERN Stack">
