@@ -1,30 +1,73 @@
-# React + TypeScript + Vite
+<div style="background-color:#f8f9fa; padding: 20px; border-radius: 10px; text-align: left;">
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<h1 align="left">Study Online - E-Learning Website</h1>
 
-Currently, two official plugins are available:
+<p align="left">
+  <img src="https://img.shields.io/badge/MERN-Stack-blueviolet"  alt="MERN Stack">
+  <img src="https://img.shields.io/badge/TypeScript-%E2%9D%A4-blue" alt="TypeScript">
+  <img src="https://img.shields.io/badge/RESTful%20API-%E2%9C%A8-green" alt="RESTful API">
+  <img src="https://img.shields.io/badge/WebRTC-%F0%9F%93%B1-orange" alt="WebRTC">
+  <img src="https://img.shields.io/badge/Socket.IO-%F0%9F%92%AC-lightgrey" alt="Socket.IO">
+</p>
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+<p align="left">
+  <a>About</a> •
+  <a>Technologies Used</a> •
+  <a>Features</a> •
+  <a>Deployment</a> •
+  <a>Usage</a> •
+  <a>Contributing</a> •
+  <a>Feedback</a>
+</p>
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend updating the configuration to enable type aware lint rules:
+## About
 
-- Configure the top-level `parserOptions` property like this:
+Study Online is an E-Learning platform designed to make coding education accessible for individuals facing challenges attending institutions or struggling with self-learning. The project aims to offer learning materials and assign dedicated mentors to support candidates throughout their learning journey via video calls and chats.
 
-```js
-export default {
-  // other rules...
-  parserOptions: {
-    ecmaVersion: 'latest',
-    sourceType: 'module',
-    project: ['./tsconfig.json', './tsconfig.node.json'],
-    tsconfigRootDir: __dirname,
-  },
-}
-```
+## Technologies Used
 
-- Replace `plugin:@typescript-eslint/recommended` to `plugin:@typescript-eslint/recommended-type-checked` or `plugin:@typescript-eslint/strict-type-checked`
-- Optionally add `plugin:@typescript-eslint/stylistic-type-checked`
-- Install [eslint-plugin-react](https://github.com/jsx-eslint/eslint-plugin-react) and add `plugin:react/recommended` & `plugin:react/jsx-runtime` to the `extends` list
+- MongoDB
+- Express.js
+- React.js
+- Node.js
+- Tailwind CSS
+- AWS (Route53, EC2)
+- Socket.IO
+- WebRTC
+- JWT
+- Nginx
+- Vite
+- ESLint
+- Redux
+
+## Features
+
+- **Comprehensive Website:** Utilizes MongoDB, Express.js, React.js, Node.js, Redux, TypeScript, and Clean Architecture.
+- **Video Call:** Facilitates face-to-face communication between mentors and users using WebRTC.
+- **Chat Feature:** Allows users to share text and images with mentors, enhancing their understanding and making the learning experience more engaging.
+- **Version Control:** Utilizes GitHub for code management and streamlined development processes.
+  
+## Deployment
+
+The project is deployed using AWS Cloud Services, leveraging Nginx, Certbot, and PM2 to ensure reliable, scalable, and secure performance.
+
+## Usage
+
+To get started with the project, follow these steps:
+
+1. Clone this repository.
+2. Install dependencies using `npm install`.
+3. Run the development server using `npm run dev`.
+4. Access the application via the provided URL.
+
+## Contributing
+
+Contributions are welcome! Feel free to open an issue or submit a pull request.
+
+## Feedback
+
+If you have any feedback, please reach out to me at krishnaprasadc45@gmail.com
+
+</div>
