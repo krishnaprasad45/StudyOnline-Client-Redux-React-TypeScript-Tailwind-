@@ -1,9 +1,7 @@
-<div style="background-color:#f8f9fa; padding: 20px; border-radius: 10px; text-align: left;">
+<h1 align="left">Study Online: E-Learning Platform (Frontend) 🌟</h1>
+<a href="https://github.com/krishnaprasad45/StudyOnline-Server-Node.js-MongoDB-TypeScript-"><h3>View the backend code</h3></a>
 
-<h1 align="left">Frontend - React + TypeScript + Vite 🌟</h1>
-<a href="https://github.com/krishnaprasad45/StudyOnline-Server-Node.js-MongoDB-TypeScript-"><h2>Click here to see the BACKEND code 🌟</h2></a>
-
-<h2 align="left">Study Online - E-Learning Website</h1>
+**Live site:** https://react-study-online.vercel.app
 
 <p align="left">
   <img src="https://img.shields.io/badge/MERN-Stack-blueviolet"  alt="MERN Stack">
@@ -13,21 +11,11 @@
   <img src="https://img.shields.io/badge/Socket.IO-%F0%9F%92%AC-lightgrey" alt="Socket.IO">
 </p>
 
-<p align="left">
-  <a>About</a> •
-  <a>Technologies Used</a> •
-  <a>Features</a> •
-  <a>Deployment</a> •
-  <a>Usage</a> •
-  <a>Contributing</a> •
-  <a>Feedback</a>
-</p>
-
 ---
 
 ## About
 
-Study Online is an E-Learning platform designed to make coding education accessible for individuals facing challenges attending institutions or struggling with self-learning. The project aims to offer learning materials and assign dedicated mentors to support candidates throughout their learning journey via video calls and chats.
+Study Online is an e-learning platform that makes coding education accessible to people who cannot attend an institution or who find it hard to learn alone. It offers learning materials and assigns dedicated mentors, who support learners through video calls and chat.
 
 ## Technologies Used
 
@@ -36,7 +24,7 @@ Study Online is an E-Learning platform designed to make coding education accessi
 - React.js
 - Node.js
 - Tailwind CSS
-- AWS (Route53, EC2)
+- AWS (Route 53, EC2)
 - Socket.IO
 - WebRTC
 - JWT
@@ -47,23 +35,25 @@ Study Online is an E-Learning platform designed to make coding education accessi
 
 ## Features
 
-- **Comprehensive Website:** Utilizes MongoDB, Express.js, React.js, Node.js, Redux, TypeScript, and Clean Architecture.
-- **Video Call:** Facilitates face-to-face communication between mentors and users using WebRTC.
-- **Chat Feature:** Allows users to share text and images with mentors, enhancing their understanding and making the learning experience more engaging.
-- **Version Control:** Utilizes GitHub for code management and streamlined development processes.
+- **Three user roles:** Separate areas for learners, mentors and administrators.
+- **Courses:** Mentors create courses and chapters, and learners buy them through Stripe.
+- **Video calls:** Mentors and learners can meet face to face using WebRTC.
+- **Chat:** Learners can share text and images with their mentors.
+- **Google sign-in:** Learners can sign in with their Google account.
   
 ## Deployment
 
-The project is deployed using AWS Cloud Services, leveraging Nginx, Certbot, and PM2 to ensure reliable, scalable, and secure performance.
+The project was deployed on AWS using Nginx, Certbot and PM2.
 
 ## Usage
 
 To get started with the project, follow these steps:
 
 1. Clone this repository.
-2. Install dependencies using `npm install`.
-3. Run the development server using `npm run dev`.
-4. Access the application via the provided URL.
+2. Install the dependencies: `npm install`
+3. Create a `.env` file with your own values, including `VITE_APIURL` (the address of the backend) and your Firebase and Cloudinary settings.
+4. Start the development server: `npm run dev`
+5. Open the URL shown in the terminal.
 
 ## Contributing
 
@@ -71,8 +61,5 @@ Contributions are welcome! Feel free to open an issue or submit a pull request.
 
 ## Feedback
 
-If you have any feedback, please reach out to me at krishnaprasadc45@gmail.com <br>
-<a href="https://github.com/krishnaprasad45/StudyOnline-Server-Node.js-MongoDB-TypeScript-"><h1>CLICK HERE TO SEE THE BACKEND CODE 🌟</h1></a>
-
-
-</div>
+If you have any feedback, please contact me at krishnaprasadc45@gmail.com <br>
+<a href="https://github.com/krishnaprasad45/StudyOnline-Server-Node.js-MongoDB-TypeScript-"><h3>View the backend code</h3></a>
